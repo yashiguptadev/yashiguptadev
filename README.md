@@ -1,5 +1,11 @@
 # 💫 Hi 👋, I'm Yashi Gupta
+## 🤝 Open Source
 
+Contributor to [fullstack-audit-skill](https://github.com/Kuldeeep18/fullstack-audit-skill) (WOCS 2026)
+
+- Added community files: contributing guide, code of conduct, security policy and issue/PR templates ([PR #43](https://github.com/Kuldeeep18/fullstack-audit-skill/pull/43))
+- Documented dependency audit commands and triage guidance ([PR #46](https://github.com/Kuldeeep18/fullstack-audit-skill/pull/46))
+- Added metadata to the recon script's JSON output ([PR #49](https://github.com/Kuldeeep18/fullstack-audit-skill/pull/49))
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/yaashii.1) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/yashi-gupta-44a7a7324) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:yashi2006gupta@gmail.com) 
 <!-- Snake Game Repo View -->
